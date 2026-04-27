@@ -1,8 +1,9 @@
-package com.industrial.telemetry.simulator;
+package com.industrial.telemetrysimulator;
 
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import com.industrial.telemetry.simulator.model.ExecutorServiceManager;
-import com.industrial.telemetry.simulator.subscriber.MqttSubscriber;
+
+import com.industrial.telemetrysimulator.model.ExecutorServiceManager;
+import com.industrial.telemetrysimulator.subscriber.MqttSubscriber;
 
 @SpringBootApplication
 public class SimuladorDeTelimetriaApplication {

@@ -1,4 +1,4 @@
-package com.industrial.telemetry.simulator.model;
+package com.industrial.telemetrysimulator.model;
 
 import org.eclipse.paho.client.mqttv3.*;
 
