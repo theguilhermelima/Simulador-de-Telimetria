@@ -1,4 +1,4 @@
-package com.industrial.telemetrysimulator.model;
+package com.industria.telemetrysimulator.model;
 
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
